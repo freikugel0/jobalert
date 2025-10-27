@@ -14,6 +14,7 @@ import {
   SheetTitle,
 } from "@/components";
 import { Brand } from "@/components";
+import { ThemeToggle } from "./theme-toggle";
 
 const NAV_ITEMS = [
   { href: "#feature", label: "Fitur" },
@@ -50,7 +51,16 @@ export default function Navbar({ ...props }: React.ComponentProps<"div">) {
               </Link>
             ))}
           </nav>
-          <Button size="sm">Get Started</Button>
+          <Button size="sm" asChild>
+            <Link
+              href="https://t.me/jobalert0_bot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Started
+            </Link>
+          </Button>
+          <ThemeToggle />
         </div>
 
         {/* Mobile: hamburger + drawer */}
